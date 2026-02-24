@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Advanced Satellite-Driven Crop Yield Prediction Using Bidirectional Attention Enhanced LSTM"
+version: 1.0.0
+date-released: "2024-01-01"
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/Advanced-Satellite-Yield-Prediction"
+doi: "PLACEHOLDER_ZENODO_DOI"
+
+authors:
+  - family-names: "PLACEHOLDER_LAST"
+    given-names: "PLACEHOLDER_FIRST"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "PLACEHOLDER_INSTITUTION"
+
+abstract: >
+  Implementation of a Bidirectional Attention-Enhanced LSTM model for
+  multi-temporal satellite-driven crop yield prediction using vegetation
+  indices (NDVI, EVI, SAVI, NDWI, LSWI) with soil and climate covariates.
+  Includes a Streamlit web application and Google Earth Engine integration.
+
+keywords:
+  - crop yield prediction
+  - remote sensing
+  - LSTM
+  - bidirectional attention
+  - satellite imagery
+  - vegetation indices
+  - precision agriculture
+
+references:
+  - type: article
+    title: "Advanced Satellite-Driven Crop Yield Prediction Using Bidirectional Attention Enhanced LSTM"
+    journal: "Computers & Geosciences"
+    year: 2024
+    authors:
+      - family-names: "PLACEHOLDER_LAST"
+        given-names: "PLACEHOLDER_FIRST"

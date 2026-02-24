@@ -1,0 +1,24 @@
+# configs/default.yaml
+# Default training configuration for AdvancedYieldLSTM
+# Reproduces paper results when used with: python -m src.model.train --config configs/default.yaml
+
+data_path: data/synthetic.csv
+epochs: 50
+batch_size: 32
+lr: 0.001
+weight_decay: 0.0001
+seed: 42
+save_dir: results/checkpoints
+device: cpu
+
+# Model architecture
+hidden_size: 128
+num_layers: 2
+dropout: 0.3
+seq_len: 12
+
+# Data split
+val_split: 0.2
+
+# Early stopping
+early_stop_patience: 10
